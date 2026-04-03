@@ -1,0 +1,95 @@
+body {
+  background-color: chocolate;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+h1 {
+  font-size: 3rem;
+  color: #ffff;
+}
+.card {
+  text-align: center;
+
+  width: 400px;
+  padding: 20px;
+  border-bottom-right-radius: 150px;
+  border-top-left-radius: 200px;
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 7);
+  transition: all 1s ease;
+  background-color: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
+}
+.card:hover {
+  transform: scale(1.1);
+}
+button {
+  margin-right: 30px;
+  cursor: pointer;
+}
+.start {
+  padding: 5px 15px;
+  font-size: 1.2rem;
+  border-bottom-right-radius: 100px;
+  background-color: gray;
+  color: white;
+  font-weight: 800;
+  border: none;
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 1);
+  transition: all 1s ease;
+}
+.start:hover {
+  background-color: brown;
+  transform: rotate(-25deg);
+}
+.stop {
+  padding: 5px 15px;
+  font-size: 1.2rem;
+  border-bottom-right-radius: 100px;
+  font-weight: 800;
+  color: white;
+  background-color: chocolate;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 1);
+  border: none;
+  transition: all 1s ease;
+}
+.stop:hover {
+  background-color: darkorange;
+  transform: rotate(-25deg);
+}
+
+.reset {
+  padding: 5px 15px;
+  font-size: 1.2rem;
+  border-bottom-right-radius: 100px;
+  background-color: brown;
+  color: white;
+  transition: all 1.1s ease;
+  border: none;
+  font-weight: 800;
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 1);
+}
+.reset:hover {
+  transform: rotate(-20deg);
+  background-color: chocolate;
+}
+
+@media (max-width: 600px) {
+  .card {
+    width: 390px;
+    height: 300px;
+    background-color: #408a71;
+  }
+  .card h1 {
+    font-size: 1.5rem;
+    color: black;
+  }
+  button {
+    margin: 20px;
+  }
+}
