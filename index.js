@@ -4,7 +4,6 @@ let hours = 0;
 
 let timer = null;
 let dis = document.getElementById("time");
-let sound = document.getElementById("beepSound");
 
 function start() {
   if (timer !== null) return;
@@ -19,7 +18,6 @@ function start() {
       hours++;
     }
     updateTimer();
-    playSound();
   }, 1000);
 }
 
@@ -44,8 +42,4 @@ function reset() {
   minute = 0;
   hours = 0;
   updateTimer();
-}
-function playSound() {
-  sound.setInterval = 0;
-  sound.play();
 }
